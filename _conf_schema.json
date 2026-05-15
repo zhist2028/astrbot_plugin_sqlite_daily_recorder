@@ -1,0 +1,8 @@
+{
+  "topic_display_limit": {
+    "description": "在系统提示词中展示的 Topic 数量上限",
+    "type": "int",
+    "default": 20,
+    "hint": "按最近更新时间排序，最多展示多少个不同的 topic 给 AI"
+  }
+}
