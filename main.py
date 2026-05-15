@@ -169,6 +169,7 @@ class SQLiteDailyPlugin(Star):
                 "- createtime: DATETIME (auto-set on creation)\n"
                 "- updatetime: DATETIME (auto-updated on modification unless explicitly set)\n"
                 "- deleteflag: INTEGER DEFAULT 0\n\n"
+                "Hierarchical levels in `topic` are separated by `.` (dot).\n\n"
                 "You may record today's entries in the `daily` table.\n\n"
             )
 
